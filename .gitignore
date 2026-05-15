@@ -1,0 +1,61 @@
+# Ignore Mac system files
+.DS_Store
+
+# Ignore result
+result/
+
+# Ignore __pycache__
+__pycache__/
+
+# Ignore test
+# @SHAOYU: This is temporarally enabled during dev.
+test/
+test*.py
+# no use
+uv.lock
+
+# Skip config files
+*.patch
+
+# Ignore temp data
+tmp/
+commit_patch/*
+rule_database/*
+
+# Ignore local secrets and credentials
+llm_config/llm_keys.yaml
+llm_config/llm_keys*.yaml
+llm_config/*key*.yaml
+llm_config/*secret*.yaml
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Ignore result dir
+# result*
+
+*/logs/
+
+llvm/*
+linux/*
+tree-sitter-cpp/*
+*.zip
+
+*/tmp
+
+# haifeng
+.venv/
+lhf_testing/
+output/*
+results*/*
+.vscode/
+
+# shaoyu
+report.*
+tmp.py
+.codex
+
+# llm_key
+llm_keys.yaml

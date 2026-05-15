@@ -1,0 +1,14 @@
+deepseek-chat:
+  url: "https://api.deepseek.com/"
+  temperature: 1.0
+  max_tokens: 8192
+
+kimi-k2-0905-preview:
+  url: "https://api.moonshot.cn/v1"
+  temperature: 1.0
+  max_tokens: 8192
+
+gpt-5.3-codex:
+  url: "https://api.openai.com/v1"
+  temperature: 1.0
+  max_tokens: 16384

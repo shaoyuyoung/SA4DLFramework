@@ -1,0 +1,36 @@
+[project]
+name = "phoenix-dev"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bandit>=1.8.6",
+    "gitpython>=3.1.45",
+    "httpx[socks]>=0.28.1",
+    "loguru>=0.7.3",
+    "openai>=1.107.3",
+    "pandas>=2.3.2",
+    "pre-commit>=4.3.0",
+    "pydantic>=2.11.9",
+    "pyyaml>=6.0.2",
+    "semgrep>=1.136.0",
+    "setuptools==67.6.1",
+    "tree-sitter-languages>=1.10.2",
+    "tree-sitter==0.20.4",
+    "typer>=0.19.2",
+]
+
+[tool.ruff]
+target-version = "py312"
+fix = true
+
+[tool.ruff.lint]
+extend-select = ["I"]
+select = ["E", "F", "I"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"

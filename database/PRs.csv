@@ -1,0 +1,36 @@
+commit_hash,PR_URL,language,bug_type,identifier
+5596cefba623fcc0739f1e9568131a85973cf1f9,https://github.com/pytorch/pytorch/pull/155364,CPP,segmentation fault,element_size
+6c8c03c96183ed565d6d9766cbd994a6c4c6196d,https://github.com/pytorch/pytorch/pull/168320,Python,incorrect type hint,tuple[Any]
+ce9377d8447d5c6d0a9e00e1a93e5f50e76887be,https://github.com/pytorch/pytorch/pull/168165,CUDA,invalid ptr,const_data_ptr
+b04852e40452ee074a39c28d6053f6846295bd83,https://github.com/pytorch/pytorch/pull/154296,CPP/CUDA,broadcast,globalContext().deterministicAlgorithms()
+932733e0e69b8941d3d6dc1c2993d598c9ee2dde,https://github.com/pytorch/pytorch/pull/154765,OBJECT-C,memory leak,alloc] initWith
+d859e65826d511f8379db4a8c4109417e26e0772,https://github.com/pytorch/pytorch/pull/155912,Python,broadcast,
+36bf81e36396c5f08eb8cab7f7858555282ca6c2,https://github.com/pytorch/pytorch/pull/155918,Python,hardcode,
+a5f59cc2eab3a5201712c52fe48c268357ba4f3c,https://github.com/pytorch/pytorch/pull/156140,CPP,index dispatch,
+6089ebcf6dea6a4c8a679929ff0ea189a608a16c,https://github.com/pytorch/pytorch/pull/156527,CPP,segmentation fault,
+4cd6e96bf0d13f168772f6ad44267b1ac7632a97,https://github.com/pytorch/pytorch/pull/156566,Python,CSE cache invalidation,
+3cbae6dde8f2a9c3b4a3e4e079e97307c3aa52d8,https://github.com/pytorch/pytorch/pull/156567,Python,out-of-bounds,
+4ee4863232b9e07728d85254768bcba3aadc9b9a,https://github.com/pytorch/pytorch/pull/156719,CUDA,integer overflow,
+94e634942ab3c9b02288746375fa3d77b3d6b2ed,https://github.com/pytorch/pytorch/pull/165095,CUDA/Python,integer overflow,
+9b5ec0ff7c7515b59c6add9a9fc2fd3a552c479b,https://github.com/pytorch/pytorch/pull/163125,Python/CPP,metadata,
+bc0e2a0d2b2161c3e39ff9973be4329bf5fcc04b,https://github.com/pytorch/pytorch/pull/165033,Python,condition error,
+b00d388ada64f1d35022fee4cfc666342ba61843,https://github.com/pytorch/pytorch/pull/97768,CPP,null pointer deference,
+c5b8a10be5e89396da916d1069ffcb7135f0372b,https://github.com/pytorch/pytorch/pull/161792,C,null pointer deference,
+7e27347fd353928c99620495c8c531a5eba7d56b,https://github.com/pytorch/pytorch/pull/160603,CUDA,null pointer deference,
+b5191b93124069cd2948663054f81e67c79aa294,https://github.com/pytorch/pytorch/pull/148996,CPP,null pointer deference,
+db92558229a556b32d2fec852750f67627ba8fec,https://github.com/pytorch/pytorch/pull/120740,CPP,null pointer deference,
+dfdd636cfa06ac70c4aa7ad5ee5e854c46b25a8e,https://github.com/pytorch/pytorch/pull/156522,Python,integer overflow,
+8e05749d5cde0b57b6c3fa805a8d201f0c619079,https://github.com/pytorch/pytorch/pull/153240,CPP,integer overflow,
+b3ace213f240dc0f0f2a738f825f46e0d0dffca4,https://github.com/pytorch/pytorch/pull/103969,CPP,out-of-bounds,
+bc505977fb66677a09c31155c987330fbb18a865,https://github.com/pytorch/pytorch/pull/161976,CPP,out-of-bounds,
+0221e3a9606fa372c0a8f3cbdbcae55287067f91,https://github.com/pytorch/pytorch/pull/141607,CUDA,out-of-bounds,
+2d9efad38f5eec3382feb6c7a1a0472c62e118cd,https://github.com/pytorch/pytorch/pull/120894,Python,out-of-bounds,
+16e539e0e68a9a7c100e6b4d7d4ba20d67fad2eb,https://github.com/pytorch/pytorch/pull/116062,CPP,out-of-bounds,
+b5c3a17c2c207ebefcb85043f0cf94be9b2fef81,https://github.com/pytorch/pytorch/pull/110441,CPP,buffer overflow,
+4fbf884f58e0a40666b8bd716f413801e2273058,https://github.com/pytorch/pytorch/pull/110453,CPP,buffer overflow,
+585ce32ca12db7e1495e91136c745736b80e1833,https://github.com/pytorch/pytorch/pull/105537,CPP,buffer overflow,
+cd81a700ecfb84a039257896af7b8398435b089e,https://github.com/pytorch/pytorch/pull/89210,CPP,buffer overflow,
+a6a433aecd0da3ac3c8d49cb36091623f1b5ec9e,https://github.com/pytorch/pytorch/pull/94298,CPP,buffer overflow,
+c0ed87c82d9417960791c9b35ccffc302c71eca1,https://github.com/pytorch/pytorch/pull/161508,Python,type check,
+1f3d8896bc9cea7f46c50ff92b69c6aa139defcb,https://github.com/pytorch/pytorch/pull/141333,Python,metadata mismatch,
+92cc31912087253953e7a882ab1ff3693b5b679d,https://github.com/pytorch/pytorch/pull/137815,Python,memory leak,

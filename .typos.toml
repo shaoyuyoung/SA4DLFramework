@@ -1,0 +1,25 @@
+# Typos 配置文件
+# 用于配置拼写检查工具的行为
+
+[files]
+# 跳过 patch 文件的拼写检查（patch 文件包含原始代码，可能有拼写错误）
+extend-exclude = [
+    "*.patch",
+    "database/patch_databse/",
+    "*.log",
+    "*.json",
+    "*.yaml",
+]
+
+[default]
+# 设置为 false 会让 typos 只检查而不自动修复
+extend-ignore-re = [
+    # 忽略 patch 文件中的常见模式
+    "ExecuteFilesOnyByOne",  # 来自 AFL 驱动程序的函数名
+    "wraping",               # patch 中的拼写错误（保持原样）
+]
+
+[default.extend-words]
+# 添加自定义词汇，告诉 typos 这些不是拼写错误
+# Ony = "Ony"  # 如果需要保留特定拼写
+
